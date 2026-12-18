@@ -1,0 +1,10 @@
+[Tests]
+  design = 'MGXSLibrary.md MGXSReactionRateAux.md MGXSOneGroupSigmaAux.md MGXSGroupReactionRateArrayAux.md MGXSGroupSigmaArrayAux.md'
+
+  [mgxs_library]
+    type = CSVDiff
+    input = test.i
+    csvdiff = test_out.csv
+    requirement = "The system shall read an OpenMC multi-group library (mgxs.h5) via an MGXSLibrary UserObject and compute reaction rates, one-group cross sections and per-group array values from it."
+  []
+[]

@@ -1,0 +1,3 @@
+time,flux1_int,flux4_int,flux_from_vars_g1,flux_from_vars_g4,rate_arr_g1,rate_arr_g4,rate_total_int,sigma1_abs_int,sigma_arr_g1
+0,0,0,0,0,0,0,0,0,0
+1,1,4,1,4,4,4,20,0.30625,4

@@ -1,0 +1,16 @@
+[Tests]
+  design = 'MGXSLibrary.md MGXSReactionRateAux.md MGXSOneGroupSigmaAux.md MGXSGroupReactionRateArrayAux.md MGXSGroupSigmaArrayAux.md'
+
+  [mgxs_library_reactions]
+    type = CSVDiff
+    input = test.i
+    csvdiff = test_out.csv
+    requirement = "The system shall read additional vector reaction cross sections from the optional reactions subgroup of an OpenMC mgxs.h5 file and compute reaction rates, one-group cross sections, and region-integrated quantities."
+  []
+  [mgxs_library_matrix_reactions]
+    type = RunException
+    input = matrix_reaction.i
+    expect_err = 'matrix reaction; only vector reactions are supported'
+    requirement = "The system shall reject requests for matrix reactions from an OpenMC mgxs.h5 file with a clear error."
+  []
+[]
