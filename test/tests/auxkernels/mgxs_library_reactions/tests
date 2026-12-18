@@ -13,4 +13,10 @@
     expect_err = 'matrix reaction; only vector reactions are supported'
     requirement = "The system shall reject requests for matrix reactions from an OpenMC mgxs.h5 file with a clear error."
   []
+  [mgxs_library_reactions_flux_sum]
+    type = CSVDiff
+    input = flux_sum.i
+    csvdiff = flux_sum_out.csv
+    requirement = "The system shall allow loaded vector reaction cross sections to be independently combined with a group flux as the sum over flux times cross section and normalized by the total flux."
+  []
 []

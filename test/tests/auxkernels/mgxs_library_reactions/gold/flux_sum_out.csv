@@ -1,0 +1,3 @@
+time,flux_g1_int,flux_g2_int,flux_g3_int,flux_g4_int,sigma_Xt_g1,sigma_Xt_g4,manual_Xt_rate_int,manual_sigma_Xt_1g
+0,0,0,0,0,0,0,0,0
+1,1,2,3,4,0.5,0.0625,1.625,0.1625
